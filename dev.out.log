@@ -1,0 +1,76 @@
+
+> sabjihub-solutions@1.0.0 dev
+> next dev
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.36:3000
+✓ Ready in 1102ms
+Creating turbopack project {
+  dir: 'C:\\Users\\qurba\\OneDrive\\Desktop\\Project 2026\\subjihubdigital',
+  testMode: true
+}
+
+○ Compiling / ...
+ GET / 200 in 5.6s (next.js: 5.2s, application-code: 403ms)
+ GET / 200 in 406ms (next.js: 7ms, application-code: 399ms)
+✓ Compiled in 945ms
+ GET / 200 in 504ms (next.js: 290ms, application-code: 215ms)
+✓ Compiled in 820ms
+ GET / 200 in 129ms (next.js: 86ms, application-code: 43ms)
+✓ Compiled in 875ms
+ GET / 500 in 2.8s (next.js: 2.5s, application-code: 335ms)
+ GET / 500 in 51ms (next.js: 18ms, application-code: 33ms)
+ GET / 500 in 31ms (next.js: 15ms, application-code: 16ms)
+ GET / 500 in 42ms (next.js: 22ms, application-code: 20ms)
+ GET / 500 in 48ms (next.js: 34ms, application-code: 14ms)
+ GET / 200 in 521ms (next.js: 218ms, application-code: 303ms)
+ GET / 200 in 151ms (next.js: 42ms, application-code: 109ms)
+✓ Compiled in 46ms
+ GET / 200 in 199ms (next.js: 105ms, application-code: 94ms)
+✓ Compiled in 40ms
+✓ Compiled in 47ms
+ GET / 200 in 179ms (next.js: 99ms, application-code: 80ms)
+ GET / 200 in 52ms (next.js: 4ms, application-code: 49ms)
+ GET / 200 in 361ms (next.js: 12ms, application-code: 349ms)
+ GET / 200 in 387ms (next.js: 11ms, application-code: 375ms)
+✓ Compiled in 780ms
+ GET / 500 in 69ms (next.js: 38ms, application-code: 31ms)
+ GET / 500 in 28ms (next.js: 14ms, application-code: 14ms)
+ GET / 500 in 24ms (next.js: 12ms, application-code: 12ms)
+ GET / 500 in 36ms (next.js: 14ms, application-code: 22ms)
+✓ Compiled in 4.2s
+ GET / 200 in 319ms (next.js: 18ms, application-code: 301ms)
+ GET /book-consultation 200 in 1679ms (next.js: 1642ms, application-code: 37ms)
+ POST /api/razorpay/order 500 in 855ms (next.js: 828ms, application-code: 28ms)
+✓ Compiled in 1415ms
+ GET / 500 in 229ms (next.js: 162ms, application-code: 67ms)
+ GET / 500 in 28ms (next.js: 11ms, application-code: 17ms)
+ GET / 500 in 22ms (next.js: 10ms, application-code: 12ms)
+ GET / 500 in 44ms (next.js: 13ms, application-code: 30ms)
+ GET / 500 in 45ms (next.js: 27ms, application-code: 19ms)
+ GET / 500 in 25ms (next.js: 9ms, application-code: 16ms)
+✓ Compiled in 590ms
+ GET / 200 in 487ms (next.js: 139ms, application-code: 348ms)
+ GET / 200 in 132ms (next.js: 3ms, application-code: 129ms)
+ GET / 200 in 108ms (next.js: 3ms, application-code: 105ms)
+ GET / 200 in 124ms (next.js: 4ms, application-code: 120ms)
+ GET / 200 in 119ms (next.js: 3ms, application-code: 116ms)
+ GET / 200 in 149ms (next.js: 10ms, application-code: 139ms)
+ GET /book-consultation 200 in 99ms (next.js: 56ms, application-code: 43ms)
+ GET /book-consultation 200 in 51ms (next.js: 6ms, application-code: 44ms)
+✓ Compiled in 2.9s
+ GET / 200 in 1635ms (next.js: 898ms, application-code: 738ms)
+ GET / 200 in 242ms (next.js: 20ms, application-code: 222ms)
+ GET / 200 in 134ms (next.js: 20ms, application-code: 114ms)
+ GET / 200 in 752ms (next.js: 106ms, application-code: 646ms)
+ GET / 200 in 156ms (next.js: 9ms, application-code: 147ms)
+ GET / 200 in 122ms (next.js: 10ms, application-code: 112ms)
+ GET / 200 in 125ms (next.js: 10ms, application-code: 115ms)
+ GET / 200 in 373ms (next.js: 27ms, application-code: 347ms)
+ GET / 200 in 2.2s (next.js: 291ms, application-code: 1894ms)
+ GET / 200 in 689ms (next.js: 153ms, application-code: 536ms)
+ GET / 200 in 1092ms (next.js: 197ms, application-code: 895ms)
+ GET / 200 in 301ms (next.js: 16ms, application-code: 285ms)
+✓ Compiled in 3.2s
+✓ Compiled in 1995ms
